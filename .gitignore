@@ -1,0 +1,83 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.installed.cfg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===============================
+# Virtual Environments
+# ===============================
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# PROJECT SPECIFIC - IGNORE THESE
+# ===============================
+
+# Data files (download from Kaggle - too large for git)
+data/*.csv
+data/*.json
+data/*.parquet
+
+# All checkpoints and model weights (too large)
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# All experiment outputs (regeneratable)
+experiments/
+comparison_results/
+output/
+
+# Lightning and TensorBoard logs
+lightning_logs/
+tb_logs/
+**/tb_logs/
+**/*tfevents*
+
+# Generated files
+*.png
+*.pdf
+REPORT.md
+*_summary.csv
+*_epochs.csv
+
+# HuggingFace cache
+.cache/
+
+# Temporary
+*.tmp
+*.log
+*.bak
